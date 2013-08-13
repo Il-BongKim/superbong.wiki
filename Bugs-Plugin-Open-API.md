@@ -1,8 +1,11 @@
-
 #Markdown Live Editor#
-#Hi#
+#Bugs Plugin App Api#
 
-This is a [Markdown][1] live editor built using [WMD][2] and other open source tools. I use it to write entries for my [posterous][3] blog and other places where Markdown is needed.
+벅스 Plugin Api 는 외부앱에서 벅스 서비스를 간단하게 이용할수 있도록 안드로이드 Broadcast Message / Provider 방식으로 구현되어 안드로이드 앱에서 간단하게 적용할수 있습니다. 
+
+음악 재생 컨트롤은 Broadcast Message 를 통해서 이루어 지고
+벅스 실시간 차트 , 앨범 차트 등 Meta Data를 포함하는 데이터들은 Provider 를 이용합니다.
+
 
 ##Usage##
 
