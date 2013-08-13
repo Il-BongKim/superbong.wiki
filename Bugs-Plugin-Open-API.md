@@ -1,4 +1,3 @@
-#Markdown Live Editor#
 #Bugs Plugin App Api#
 
 벅스 Plugin Api 는 외부앱에서 벅스 서비스를 간단하게 이용할수 있도록 안드로이드 Broadcast Message / Provider 방식으로 구현되어 안드로이드 앱에서 간단하게 적용할수 있습니다. 
