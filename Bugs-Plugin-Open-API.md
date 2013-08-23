@@ -9,7 +9,8 @@
 ##Music Control##
 
  - 음악 오픈 (open)
-sendBroadcast("open", "playpos", position);
+`
+`sendBroadcast("open", "playpos", position);
 
  - 이전 (previous)
 
