@@ -9,24 +9,15 @@
 ##Music Control##
 
  - 음악 오픈 (open)
-
-> sendBroadcast("open", "playpos", position);
-
  - 이전 (previous)
-
-> sendBroadcast("previous");
-
  - 다음 (next)
- 
-> sendBroadcast("next");
-
- - 뮤직 재생
- - 멈춤
- - 중지
- - 재생중인 곡정보 요청
- - 재생중인 위치 요청
- - 리피트 모드 설정
- - 셔플 모드 설정
+ - 뮤직 재생 (togglepause)
+ - 멈춤 (pause)
+ - 중지 (stop)
+ - 재생중인 곡정보 요청 (info)
+ - 재생중인 위치 요청 (progress)
+ - 리피트 모드 설정 (repeatmode)
+ - 셔플 모드 설정 (shufflemode)
 
 ###Writting code ###
 
@@ -38,6 +29,19 @@
     		intent.putExtra("command", cmd);
     		this.getApplicationContext().sendBroadcast(intent);
     	}
+    
+    sendBroadcast("previous");
+    sendBroadcast("next");
+    sendBroadcast("togglepause");
+    sendBroadcast("open", "playpos", position);
+    sendBroadcast("pause");
+    sendBroadcast("stop");
+    sendBroadcast("info");
+    sendBroadcast("progress");
+    sendBroadcast("repeatmode", "repeatmode", repeatmode);
+    sendBroadcast("shufflemode", "shufflemode", shufflemode);
+    
+    
 
 
 
