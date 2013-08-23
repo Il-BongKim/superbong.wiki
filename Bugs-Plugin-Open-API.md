@@ -5,16 +5,18 @@
 음악 재생 컨트롤은 Broadcast Message 를 통해서 이루어 지고
 벅스 실시간 차트 , 앨범 차트 등 Meta Data를 포함하는 데이터들은 Provider 를 이용합니다.
 
+sendBroadcast("open", "playpos", position);
+
+
+`
+sendBroadcast("open", "playpos", position);
+
+
+`
 
 ##Music Control##
 
  - 음악 오픈 (open)
-`
-
-sendBroadcast("open", "playpos", position);
-
-`
-
  - 이전 (previous)
 
 sendBroadcast("previous");
