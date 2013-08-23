@@ -9,8 +9,7 @@
 ##Music Control##
 
  - 음악 오픈 (open)
-
-> sendBroadcast("open", "playpos", position);
+sendBroadcast("open", "playpos", position);
 
  - 이전 (previous)
 
@@ -39,7 +38,11 @@
     	}
 
 
-
+`  	private void sendBroadcast(String cmd) {
+    		Intent intent = new Intent(MEDIA_MESSAGE);
+    		intent.putExtra("command", cmd);
+    		this.getApplicationContext().sendBroadcast(intent);
+    	}`
 
   [1]: http://posterous.com/help/markdown
   [2]: https://github.com/derobins/wmd
