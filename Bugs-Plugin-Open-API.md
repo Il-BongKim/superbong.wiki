@@ -13,11 +13,11 @@ sendBroadcast("open", "playpos", position);
 
  - 이전 (previous)
 
-> sendBroadcast("previous");
+sendBroadcast("previous");
 
  - 다음 (next)
  
-> sendBroadcast("next");
+sendBroadcast("next");
 
  - 뮤직 재생
  - 멈춤
@@ -37,12 +37,6 @@ sendBroadcast("open", "playpos", position);
     		this.getApplicationContext().sendBroadcast(intent);
     	}
 
-
-`  	private void sendBroadcast(String cmd) {
-    		Intent intent = new Intent(MEDIA_MESSAGE);
-    		intent.putExtra("command", cmd);
-    		this.getApplicationContext().sendBroadcast(intent);
-    	}`
 
   [1]: http://posterous.com/help/markdown
   [2]: https://github.com/derobins/wmd
